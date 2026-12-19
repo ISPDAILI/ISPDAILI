@@ -63,7 +63,7 @@ We provide 90M+ real residential IPs across 200+ countries and regions, powering
 
 ## 📫 联系方式 / Contact
 
-- Email: `your-email@example.com`（请替换为你的邮箱）
+- Email: `service@ispdaili.com`（请替换为你的邮箱）
 - 商务合作 Business: 通过官网 [商务合作](https://ispdaili.com) 页面提交
 
 > ⚠️ 所有代理产品仅支持在**海外网络环境**下使用，且须遵守当地法律法规与平台条款。
